@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "Loom Khata",
+    "slug": "loom-khata",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "android": { "package": "com.surat.loomkhata" }
+  }
+}
