@@ -1,9 +1,18 @@
 {
   "expo": {
     "name": "Loom Khata",
-    "slug": "loom-khata",
+    "slug": "loom",
+    "owner": "vahv685s-team",
     "version": "1.0.0",
     "orientation": "portrait",
-    "android": { "package": "com.surat.loomkhata" }
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.surat.loomkhata"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "202faa54-5dfe-4e5f-956c-df6fcdf5132b"
+      }
+    }
   }
 }
